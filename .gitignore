@@ -1,0 +1,21 @@
+# Ignore data files
+creditcard.csv
+*.csv
+*.tsv
+*.data
+*.dat
+*.zip
+*.gz
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.sav
+*.npz
+*.npy
